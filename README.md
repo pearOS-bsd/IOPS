@@ -18,7 +18,7 @@ Dictionary keys the battery UI reads (to confirm on a real laptop): `kIOPSNameKe
 4. Compare with Apple: dump `IOPSCopyPowerSourcesInfo` / descriptions on a real MacBook (a friend's, as for Solarium) and on the VM (empty), REA of IOKit's `IOPS*` functions in the dyld cache.
 
 ## Existing code to reuse
-`apps/controlcenter-cocoa/CCPlatform.c` (`ccp_battery_*`), `apps/topbar/ControlCenter.m` (`BatteryPct`, `Charging`).
+`apps/controlcenter-cocoa/CCPlatform.c` (`ccp_battery_*`).
 
 ## Rules for this repository
 - Our code: BSD-2-Clause. Apple files are never copied here: reference material is read from the user's own Mac (`macdeps`), notes and measured values are written in our own words (`docs/`).
